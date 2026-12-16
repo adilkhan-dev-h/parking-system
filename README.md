@@ -91,3 +91,6 @@ java Main
 - Лимиты массивов: 30 мест, 50 клиентов, 30 активных талонов, 200 записей истории
 - У одного клиента один автомобиль
 - Время парковки вводится вручную в часах
+
+
+https://docs.google.com/presentation/d/1yE__R7o0_52rENj1exBJyL6WRVm6ZRaK/edit?usp=sharing&ouid=112780112260009977593&rtpof=true&sd=true
